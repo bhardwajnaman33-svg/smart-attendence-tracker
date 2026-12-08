@@ -1,0 +1,601 @@
+roll_number,student_name,course,date,status
+KR100,Student 1,Python,2026-11-15,P
+KR100,Student 1,Python,2026-11-16,P
+KR100,Student 1,Python,2026-11-17,P
+KR100,Student 1,Python,2026-11-18,P
+KR100,Student 1,Python,2026-11-19,P
+KR100,Student 1,Python,2026-11-20,P
+KR100,Student 1,Python,2026-11-21,P
+KR100,Student 1,Python,2026-11-22,P
+KR100,Student 1,Python,2026-11-23,P
+KR100,Student 1,Python,2026-11-24,P
+KR101,Student 2,Python,2026-11-15,P
+KR101,Student 2,Python,2026-11-16,P
+KR101,Student 2,Python,2026-11-17,P
+KR101,Student 2,Python,2026-11-18,P
+KR101,Student 2,Python,2026-11-19,P
+KR101,Student 2,Python,2026-11-20,A
+KR101,Student 2,Python,2026-11-21,P
+KR101,Student 2,Python,2026-11-22,A
+KR101,Student 2,Python,2026-11-23,P
+KR101,Student 2,Python,2026-11-24,P
+KR102,Student 3,Python,2026-11-15,A
+KR102,Student 3,Python,2026-11-16,P
+KR102,Student 3,Python,2026-11-17,P
+KR102,Student 3,Python,2026-11-18,A
+KR102,Student 3,Python,2026-11-19,P
+KR102,Student 3,Python,2026-11-20,P
+KR102,Student 3,Python,2026-11-21,P
+KR102,Student 3,Python,2026-11-22,P
+KR102,Student 3,Python,2026-11-23,P
+KR102,Student 3,Python,2026-11-24,P
+KR103,Student 4,Python,2026-11-15,A
+KR103,Student 4,Python,2026-11-16,P
+KR103,Student 4,Python,2026-11-17,P
+KR103,Student 4,Python,2026-11-18,A
+KR103,Student 4,Python,2026-11-19,P
+KR103,Student 4,Python,2026-11-20,P
+KR103,Student 4,Python,2026-11-21,P
+KR103,Student 4,Python,2026-11-22,P
+KR103,Student 4,Python,2026-11-23,P
+KR103,Student 4,Python,2026-11-24,A
+KR104,Student 5,Python,2026-11-15,P
+KR104,Student 5,Python,2026-11-16,P
+KR104,Student 5,Python,2026-11-17,P
+KR104,Student 5,Python,2026-11-18,A
+KR104,Student 5,Python,2026-11-19,P
+KR104,Student 5,Python,2026-11-20,P
+KR104,Student 5,Python,2026-11-21,P
+KR104,Student 5,Python,2026-11-22,P
+KR104,Student 5,Python,2026-11-23,P
+KR104,Student 5,Python,2026-11-24,P
+KR105,Student 6,Python,2026-11-15,P
+KR105,Student 6,Python,2026-11-16,A
+KR105,Student 6,Python,2026-11-17,P
+KR105,Student 6,Python,2026-11-18,P
+KR105,Student 6,Python,2026-11-19,P
+KR105,Student 6,Python,2026-11-20,P
+KR105,Student 6,Python,2026-11-21,P
+KR105,Student 6,Python,2026-11-22,P
+KR105,Student 6,Python,2026-11-23,A
+KR105,Student 6,Python,2026-11-24,P
+KR106,Student 7,Python,2026-11-15,P
+KR106,Student 7,Python,2026-11-16,P
+KR106,Student 7,Python,2026-11-17,P
+KR106,Student 7,Python,2026-11-18,P
+KR106,Student 7,Python,2026-11-19,P
+KR106,Student 7,Python,2026-11-20,P
+KR106,Student 7,Python,2026-11-21,P
+KR106,Student 7,Python,2026-11-22,P
+KR106,Student 7,Python,2026-11-23,P
+KR106,Student 7,Python,2026-11-24,P
+KR107,Student 8,Python,2026-11-15,P
+KR107,Student 8,Python,2026-11-16,P
+KR107,Student 8,Python,2026-11-17,P
+KR107,Student 8,Python,2026-11-18,P
+KR107,Student 8,Python,2026-11-19,A
+KR107,Student 8,Python,2026-11-20,P
+KR107,Student 8,Python,2026-11-21,P
+KR107,Student 8,Python,2026-11-22,A
+KR107,Student 8,Python,2026-11-23,P
+KR107,Student 8,Python,2026-11-24,P
+KR108,Student 9,Python,2026-11-15,P
+KR108,Student 9,Python,2026-11-16,A
+KR108,Student 9,Python,2026-11-17,P
+KR108,Student 9,Python,2026-11-18,P
+KR108,Student 9,Python,2026-11-19,P
+KR108,Student 9,Python,2026-11-20,P
+KR108,Student 9,Python,2026-11-21,P
+KR108,Student 9,Python,2026-11-22,P
+KR108,Student 9,Python,2026-11-23,P
+KR108,Student 9,Python,2026-11-24,P
+KR109,Student 10,Python,2026-11-15,P
+KR109,Student 10,Python,2026-11-16,P
+KR109,Student 10,Python,2026-11-17,P
+KR109,Student 10,Python,2026-11-18,P
+KR109,Student 10,Python,2026-11-19,A
+KR109,Student 10,Python,2026-11-20,P
+KR109,Student 10,Python,2026-11-21,P
+KR109,Student 10,Python,2026-11-22,P
+KR109,Student 10,Python,2026-11-23,P
+KR109,Student 10,Python,2026-11-24,A
+KR110,Student 11,Python,2026-11-15,P
+KR110,Student 11,Python,2026-11-16,P
+KR110,Student 11,Python,2026-11-17,P
+KR110,Student 11,Python,2026-11-18,P
+KR110,Student 11,Python,2026-11-19,P
+KR110,Student 11,Python,2026-11-20,P
+KR110,Student 11,Python,2026-11-21,P
+KR110,Student 11,Python,2026-11-22,A
+KR110,Student 11,Python,2026-11-23,P
+KR110,Student 11,Python,2026-11-24,P
+KR111,Student 12,Python,2026-11-15,A
+KR111,Student 12,Python,2026-11-16,P
+KR111,Student 12,Python,2026-11-17,P
+KR111,Student 12,Python,2026-11-18,P
+KR111,Student 12,Python,2026-11-19,P
+KR111,Student 12,Python,2026-11-20,A
+KR111,Student 12,Python,2026-11-21,P
+KR111,Student 12,Python,2026-11-22,A
+KR111,Student 12,Python,2026-11-23,P
+KR111,Student 12,Python,2026-11-24,P
+KR112,Student 13,Python,2026-11-15,P
+KR112,Student 13,Python,2026-11-16,P
+KR112,Student 13,Python,2026-11-17,P
+KR112,Student 13,Python,2026-11-18,P
+KR112,Student 13,Python,2026-11-19,P
+KR112,Student 13,Python,2026-11-20,P
+KR112,Student 13,Python,2026-11-21,P
+KR112,Student 13,Python,2026-11-22,P
+KR112,Student 13,Python,2026-11-23,P
+KR112,Student 13,Python,2026-11-24,P
+KR113,Student 14,Python,2026-11-15,P
+KR113,Student 14,Python,2026-11-16,P
+KR113,Student 14,Python,2026-11-17,A
+KR113,Student 14,Python,2026-11-18,P
+KR113,Student 14,Python,2026-11-19,A
+KR113,Student 14,Python,2026-11-20,P
+KR113,Student 14,Python,2026-11-21,P
+KR113,Student 14,Python,2026-11-22,P
+KR113,Student 14,Python,2026-11-23,P
+KR113,Student 14,Python,2026-11-24,A
+KR114,Student 15,Python,2026-11-15,P
+KR114,Student 15,Python,2026-11-16,P
+KR114,Student 15,Python,2026-11-17,P
+KR114,Student 15,Python,2026-11-18,A
+KR114,Student 15,Python,2026-11-19,A
+KR114,Student 15,Python,2026-11-20,A
+KR114,Student 15,Python,2026-11-21,P
+KR114,Student 15,Python,2026-11-22,P
+KR114,Student 15,Python,2026-11-23,P
+KR114,Student 15,Python,2026-11-24,P
+KR115,Student 16,Python,2026-11-15,P
+KR115,Student 16,Python,2026-11-16,P
+KR115,Student 16,Python,2026-11-17,A
+KR115,Student 16,Python,2026-11-18,P
+KR115,Student 16,Python,2026-11-19,P
+KR115,Student 16,Python,2026-11-20,P
+KR115,Student 16,Python,2026-11-21,P
+KR115,Student 16,Python,2026-11-22,P
+KR115,Student 16,Python,2026-11-23,P
+KR115,Student 16,Python,2026-11-24,A
+KR116,Student 17,Python,2026-11-15,P
+KR116,Student 17,Python,2026-11-16,P
+KR116,Student 17,Python,2026-11-17,P
+KR116,Student 17,Python,2026-11-18,A
+KR116,Student 17,Python,2026-11-19,P
+KR116,Student 17,Python,2026-11-20,P
+KR116,Student 17,Python,2026-11-21,P
+KR116,Student 17,Python,2026-11-22,P
+KR116,Student 17,Python,2026-11-23,P
+KR116,Student 17,Python,2026-11-24,A
+KR117,Student 18,Python,2026-11-15,P
+KR117,Student 18,Python,2026-11-16,P
+KR117,Student 18,Python,2026-11-17,P
+KR117,Student 18,Python,2026-11-18,P
+KR117,Student 18,Python,2026-11-19,P
+KR117,Student 18,Python,2026-11-20,P
+KR117,Student 18,Python,2026-11-21,P
+KR117,Student 18,Python,2026-11-22,P
+KR117,Student 18,Python,2026-11-23,P
+KR117,Student 18,Python,2026-11-24,P
+KR118,Student 19,Python,2026-11-15,P
+KR118,Student 19,Python,2026-11-16,P
+KR118,Student 19,Python,2026-11-17,P
+KR118,Student 19,Python,2026-11-18,A
+KR118,Student 19,Python,2026-11-19,A
+KR118,Student 19,Python,2026-11-20,P
+KR118,Student 19,Python,2026-11-21,P
+KR118,Student 19,Python,2026-11-22,P
+KR118,Student 19,Python,2026-11-23,P
+KR118,Student 19,Python,2026-11-24,P
+KR119,Student 20,Python,2026-11-15,P
+KR119,Student 20,Python,2026-11-16,P
+KR119,Student 20,Python,2026-11-17,P
+KR119,Student 20,Python,2026-11-18,A
+KR119,Student 20,Python,2026-11-19,P
+KR119,Student 20,Python,2026-11-20,P
+KR119,Student 20,Python,2026-11-21,P
+KR119,Student 20,Python,2026-11-22,A
+KR119,Student 20,Python,2026-11-23,P
+KR119,Student 20,Python,2026-11-24,P
+KR100,Student 1,Mathematics,2026-11-15,P
+KR100,Student 1,Mathematics,2026-11-16,A
+KR100,Student 1,Mathematics,2026-11-17,P
+KR100,Student 1,Mathematics,2026-11-18,A
+KR100,Student 1,Mathematics,2026-11-19,P
+KR100,Student 1,Mathematics,2026-11-20,P
+KR100,Student 1,Mathematics,2026-11-21,P
+KR100,Student 1,Mathematics,2026-11-22,P
+KR100,Student 1,Mathematics,2026-11-23,P
+KR100,Student 1,Mathematics,2026-11-24,A
+KR101,Student 2,Mathematics,2026-11-15,P
+KR101,Student 2,Mathematics,2026-11-16,P
+KR101,Student 2,Mathematics,2026-11-17,A
+KR101,Student 2,Mathematics,2026-11-18,P
+KR101,Student 2,Mathematics,2026-11-19,A
+KR101,Student 2,Mathematics,2026-11-20,P
+KR101,Student 2,Mathematics,2026-11-21,P
+KR101,Student 2,Mathematics,2026-11-22,P
+KR101,Student 2,Mathematics,2026-11-23,P
+KR101,Student 2,Mathematics,2026-11-24,P
+KR102,Student 3,Mathematics,2026-11-15,P
+KR102,Student 3,Mathematics,2026-11-16,A
+KR102,Student 3,Mathematics,2026-11-17,P
+KR102,Student 3,Mathematics,2026-11-18,P
+KR102,Student 3,Mathematics,2026-11-19,P
+KR102,Student 3,Mathematics,2026-11-20,A
+KR102,Student 3,Mathematics,2026-11-21,P
+KR102,Student 3,Mathematics,2026-11-22,P
+KR102,Student 3,Mathematics,2026-11-23,A
+KR102,Student 3,Mathematics,2026-11-24,P
+KR103,Student 4,Mathematics,2026-11-15,P
+KR103,Student 4,Mathematics,2026-11-16,P
+KR103,Student 4,Mathematics,2026-11-17,P
+KR103,Student 4,Mathematics,2026-11-18,P
+KR103,Student 4,Mathematics,2026-11-19,A
+KR103,Student 4,Mathematics,2026-11-20,P
+KR103,Student 4,Mathematics,2026-11-21,P
+KR103,Student 4,Mathematics,2026-11-22,P
+KR103,Student 4,Mathematics,2026-11-23,P
+KR103,Student 4,Mathematics,2026-11-24,P
+KR104,Student 5,Mathematics,2026-11-15,A
+KR104,Student 5,Mathematics,2026-11-16,P
+KR104,Student 5,Mathematics,2026-11-17,P
+KR104,Student 5,Mathematics,2026-11-18,P
+KR104,Student 5,Mathematics,2026-11-19,P
+KR104,Student 5,Mathematics,2026-11-20,P
+KR104,Student 5,Mathematics,2026-11-21,P
+KR104,Student 5,Mathematics,2026-11-22,P
+KR104,Student 5,Mathematics,2026-11-23,P
+KR104,Student 5,Mathematics,2026-11-24,P
+KR105,Student 6,Mathematics,2026-11-15,P
+KR105,Student 6,Mathematics,2026-11-16,P
+KR105,Student 6,Mathematics,2026-11-17,P
+KR105,Student 6,Mathematics,2026-11-18,A
+KR105,Student 6,Mathematics,2026-11-19,P
+KR105,Student 6,Mathematics,2026-11-20,A
+KR105,Student 6,Mathematics,2026-11-21,P
+KR105,Student 6,Mathematics,2026-11-22,P
+KR105,Student 6,Mathematics,2026-11-23,P
+KR105,Student 6,Mathematics,2026-11-24,A
+KR106,Student 7,Mathematics,2026-11-15,A
+KR106,Student 7,Mathematics,2026-11-16,A
+KR106,Student 7,Mathematics,2026-11-17,P
+KR106,Student 7,Mathematics,2026-11-18,A
+KR106,Student 7,Mathematics,2026-11-19,P
+KR106,Student 7,Mathematics,2026-11-20,P
+KR106,Student 7,Mathematics,2026-11-21,P
+KR106,Student 7,Mathematics,2026-11-22,P
+KR106,Student 7,Mathematics,2026-11-23,P
+KR106,Student 7,Mathematics,2026-11-24,A
+KR107,Student 8,Mathematics,2026-11-15,P
+KR107,Student 8,Mathematics,2026-11-16,P
+KR107,Student 8,Mathematics,2026-11-17,P
+KR107,Student 8,Mathematics,2026-11-18,A
+KR107,Student 8,Mathematics,2026-11-19,P
+KR107,Student 8,Mathematics,2026-11-20,P
+KR107,Student 8,Mathematics,2026-11-21,A
+KR107,Student 8,Mathematics,2026-11-22,P
+KR107,Student 8,Mathematics,2026-11-23,P
+KR107,Student 8,Mathematics,2026-11-24,P
+KR108,Student 9,Mathematics,2026-11-15,P
+KR108,Student 9,Mathematics,2026-11-16,P
+KR108,Student 9,Mathematics,2026-11-17,P
+KR108,Student 9,Mathematics,2026-11-18,P
+KR108,Student 9,Mathematics,2026-11-19,P
+KR108,Student 9,Mathematics,2026-11-20,P
+KR108,Student 9,Mathematics,2026-11-21,A
+KR108,Student 9,Mathematics,2026-11-22,P
+KR108,Student 9,Mathematics,2026-11-23,A
+KR108,Student 9,Mathematics,2026-11-24,P
+KR109,Student 10,Mathematics,2026-11-15,P
+KR109,Student 10,Mathematics,2026-11-16,P
+KR109,Student 10,Mathematics,2026-11-17,A
+KR109,Student 10,Mathematics,2026-11-18,P
+KR109,Student 10,Mathematics,2026-11-19,P
+KR109,Student 10,Mathematics,2026-11-20,A
+KR109,Student 10,Mathematics,2026-11-21,P
+KR109,Student 10,Mathematics,2026-11-22,P
+KR109,Student 10,Mathematics,2026-11-23,A
+KR109,Student 10,Mathematics,2026-11-24,P
+KR110,Student 11,Mathematics,2026-11-15,P
+KR110,Student 11,Mathematics,2026-11-16,P
+KR110,Student 11,Mathematics,2026-11-17,P
+KR110,Student 11,Mathematics,2026-11-18,P
+KR110,Student 11,Mathematics,2026-11-19,P
+KR110,Student 11,Mathematics,2026-11-20,A
+KR110,Student 11,Mathematics,2026-11-21,P
+KR110,Student 11,Mathematics,2026-11-22,P
+KR110,Student 11,Mathematics,2026-11-23,P
+KR110,Student 11,Mathematics,2026-11-24,P
+KR111,Student 12,Mathematics,2026-11-15,P
+KR111,Student 12,Mathematics,2026-11-16,P
+KR111,Student 12,Mathematics,2026-11-17,A
+KR111,Student 12,Mathematics,2026-11-18,P
+KR111,Student 12,Mathematics,2026-11-19,P
+KR111,Student 12,Mathematics,2026-11-20,P
+KR111,Student 12,Mathematics,2026-11-21,P
+KR111,Student 12,Mathematics,2026-11-22,P
+KR111,Student 12,Mathematics,2026-11-23,A
+KR111,Student 12,Mathematics,2026-11-24,P
+KR112,Student 13,Mathematics,2026-11-15,A
+KR112,Student 13,Mathematics,2026-11-16,A
+KR112,Student 13,Mathematics,2026-11-17,A
+KR112,Student 13,Mathematics,2026-11-18,P
+KR112,Student 13,Mathematics,2026-11-19,P
+KR112,Student 13,Mathematics,2026-11-20,P
+KR112,Student 13,Mathematics,2026-11-21,P
+KR112,Student 13,Mathematics,2026-11-22,A
+KR112,Student 13,Mathematics,2026-11-23,P
+KR112,Student 13,Mathematics,2026-11-24,A
+KR113,Student 14,Mathematics,2026-11-15,P
+KR113,Student 14,Mathematics,2026-11-16,A
+KR113,Student 14,Mathematics,2026-11-17,P
+KR113,Student 14,Mathematics,2026-11-18,A
+KR113,Student 14,Mathematics,2026-11-19,A
+KR113,Student 14,Mathematics,2026-11-20,A
+KR113,Student 14,Mathematics,2026-11-21,P
+KR113,Student 14,Mathematics,2026-11-22,P
+KR113,Student 14,Mathematics,2026-11-23,P
+KR113,Student 14,Mathematics,2026-11-24,P
+KR114,Student 15,Mathematics,2026-11-15,P
+KR114,Student 15,Mathematics,2026-11-16,P
+KR114,Student 15,Mathematics,2026-11-17,P
+KR114,Student 15,Mathematics,2026-11-18,P
+KR114,Student 15,Mathematics,2026-11-19,P
+KR114,Student 15,Mathematics,2026-11-20,P
+KR114,Student 15,Mathematics,2026-11-21,A
+KR114,Student 15,Mathematics,2026-11-22,P
+KR114,Student 15,Mathematics,2026-11-23,P
+KR114,Student 15,Mathematics,2026-11-24,P
+KR115,Student 16,Mathematics,2026-11-15,P
+KR115,Student 16,Mathematics,2026-11-16,P
+KR115,Student 16,Mathematics,2026-11-17,P
+KR115,Student 16,Mathematics,2026-11-18,P
+KR115,Student 16,Mathematics,2026-11-19,P
+KR115,Student 16,Mathematics,2026-11-20,P
+KR115,Student 16,Mathematics,2026-11-21,P
+KR115,Student 16,Mathematics,2026-11-22,A
+KR115,Student 16,Mathematics,2026-11-23,P
+KR115,Student 16,Mathematics,2026-11-24,P
+KR116,Student 17,Mathematics,2026-11-15,P
+KR116,Student 17,Mathematics,2026-11-16,P
+KR116,Student 17,Mathematics,2026-11-17,P
+KR116,Student 17,Mathematics,2026-11-18,P
+KR116,Student 17,Mathematics,2026-11-19,P
+KR116,Student 17,Mathematics,2026-11-20,A
+KR116,Student 17,Mathematics,2026-11-21,P
+KR116,Student 17,Mathematics,2026-11-22,P
+KR116,Student 17,Mathematics,2026-11-23,A
+KR116,Student 17,Mathematics,2026-11-24,P
+KR117,Student 18,Mathematics,2026-11-15,P
+KR117,Student 18,Mathematics,2026-11-16,P
+KR117,Student 18,Mathematics,2026-11-17,P
+KR117,Student 18,Mathematics,2026-11-18,P
+KR117,Student 18,Mathematics,2026-11-19,P
+KR117,Student 18,Mathematics,2026-11-20,P
+KR117,Student 18,Mathematics,2026-11-21,P
+KR117,Student 18,Mathematics,2026-11-22,A
+KR117,Student 18,Mathematics,2026-11-23,A
+KR117,Student 18,Mathematics,2026-11-24,A
+KR118,Student 19,Mathematics,2026-11-15,P
+KR118,Student 19,Mathematics,2026-11-16,P
+KR118,Student 19,Mathematics,2026-11-17,A
+KR118,Student 19,Mathematics,2026-11-18,P
+KR118,Student 19,Mathematics,2026-11-19,P
+KR118,Student 19,Mathematics,2026-11-20,P
+KR118,Student 19,Mathematics,2026-11-21,P
+KR118,Student 19,Mathematics,2026-11-22,P
+KR118,Student 19,Mathematics,2026-11-23,P
+KR118,Student 19,Mathematics,2026-11-24,A
+KR119,Student 20,Mathematics,2026-11-15,A
+KR119,Student 20,Mathematics,2026-11-16,P
+KR119,Student 20,Mathematics,2026-11-17,P
+KR119,Student 20,Mathematics,2026-11-18,P
+KR119,Student 20,Mathematics,2026-11-19,P
+KR119,Student 20,Mathematics,2026-11-20,P
+KR119,Student 20,Mathematics,2026-11-21,P
+KR119,Student 20,Mathematics,2026-11-22,P
+KR119,Student 20,Mathematics,2026-11-23,P
+KR119,Student 20,Mathematics,2026-11-24,A
+KR100,Student 1,Computer Fundamentals,2026-11-15,P
+KR100,Student 1,Computer Fundamentals,2026-11-16,P
+KR100,Student 1,Computer Fundamentals,2026-11-17,P
+KR100,Student 1,Computer Fundamentals,2026-11-18,P
+KR100,Student 1,Computer Fundamentals,2026-11-19,P
+KR100,Student 1,Computer Fundamentals,2026-11-20,A
+KR100,Student 1,Computer Fundamentals,2026-11-21,A
+KR100,Student 1,Computer Fundamentals,2026-11-22,P
+KR100,Student 1,Computer Fundamentals,2026-11-23,P
+KR100,Student 1,Computer Fundamentals,2026-11-24,P
+KR101,Student 2,Computer Fundamentals,2026-11-15,P
+KR101,Student 2,Computer Fundamentals,2026-11-16,P
+KR101,Student 2,Computer Fundamentals,2026-11-17,P
+KR101,Student 2,Computer Fundamentals,2026-11-18,P
+KR101,Student 2,Computer Fundamentals,2026-11-19,P
+KR101,Student 2,Computer Fundamentals,2026-11-20,P
+KR101,Student 2,Computer Fundamentals,2026-11-21,A
+KR101,Student 2,Computer Fundamentals,2026-11-22,P
+KR101,Student 2,Computer Fundamentals,2026-11-23,P
+KR101,Student 2,Computer Fundamentals,2026-11-24,P
+KR102,Student 3,Computer Fundamentals,2026-11-15,P
+KR102,Student 3,Computer Fundamentals,2026-11-16,P
+KR102,Student 3,Computer Fundamentals,2026-11-17,A
+KR102,Student 3,Computer Fundamentals,2026-11-18,P
+KR102,Student 3,Computer Fundamentals,2026-11-19,P
+KR102,Student 3,Computer Fundamentals,2026-11-20,A
+KR102,Student 3,Computer Fundamentals,2026-11-21,P
+KR102,Student 3,Computer Fundamentals,2026-11-22,P
+KR102,Student 3,Computer Fundamentals,2026-11-23,P
+KR102,Student 3,Computer Fundamentals,2026-11-24,P
+KR103,Student 4,Computer Fundamentals,2026-11-15,P
+KR103,Student 4,Computer Fundamentals,2026-11-16,P
+KR103,Student 4,Computer Fundamentals,2026-11-17,P
+KR103,Student 4,Computer Fundamentals,2026-11-18,A
+KR103,Student 4,Computer Fundamentals,2026-11-19,P
+KR103,Student 4,Computer Fundamentals,2026-11-20,A
+KR103,Student 4,Computer Fundamentals,2026-11-21,P
+KR103,Student 4,Computer Fundamentals,2026-11-22,P
+KR103,Student 4,Computer Fundamentals,2026-11-23,A
+KR103,Student 4,Computer Fundamentals,2026-11-24,A
+KR104,Student 5,Computer Fundamentals,2026-11-15,P
+KR104,Student 5,Computer Fundamentals,2026-11-16,P
+KR104,Student 5,Computer Fundamentals,2026-11-17,P
+KR104,Student 5,Computer Fundamentals,2026-11-18,A
+KR104,Student 5,Computer Fundamentals,2026-11-19,P
+KR104,Student 5,Computer Fundamentals,2026-11-20,P
+KR104,Student 5,Computer Fundamentals,2026-11-21,P
+KR104,Student 5,Computer Fundamentals,2026-11-22,P
+KR104,Student 5,Computer Fundamentals,2026-11-23,A
+KR104,Student 5,Computer Fundamentals,2026-11-24,P
+KR105,Student 6,Computer Fundamentals,2026-11-15,P
+KR105,Student 6,Computer Fundamentals,2026-11-16,P
+KR105,Student 6,Computer Fundamentals,2026-11-17,P
+KR105,Student 6,Computer Fundamentals,2026-11-18,P
+KR105,Student 6,Computer Fundamentals,2026-11-19,P
+KR105,Student 6,Computer Fundamentals,2026-11-20,P
+KR105,Student 6,Computer Fundamentals,2026-11-21,P
+KR105,Student 6,Computer Fundamentals,2026-11-22,P
+KR105,Student 6,Computer Fundamentals,2026-11-23,A
+KR105,Student 6,Computer Fundamentals,2026-11-24,P
+KR106,Student 7,Computer Fundamentals,2026-11-15,A
+KR106,Student 7,Computer Fundamentals,2026-11-16,P
+KR106,Student 7,Computer Fundamentals,2026-11-17,P
+KR106,Student 7,Computer Fundamentals,2026-11-18,P
+KR106,Student 7,Computer Fundamentals,2026-11-19,P
+KR106,Student 7,Computer Fundamentals,2026-11-20,P
+KR106,Student 7,Computer Fundamentals,2026-11-21,P
+KR106,Student 7,Computer Fundamentals,2026-11-22,A
+KR106,Student 7,Computer Fundamentals,2026-11-23,P
+KR106,Student 7,Computer Fundamentals,2026-11-24,P
+KR107,Student 8,Computer Fundamentals,2026-11-15,A
+KR107,Student 8,Computer Fundamentals,2026-11-16,P
+KR107,Student 8,Computer Fundamentals,2026-11-17,P
+KR107,Student 8,Computer Fundamentals,2026-11-18,P
+KR107,Student 8,Computer Fundamentals,2026-11-19,P
+KR107,Student 8,Computer Fundamentals,2026-11-20,P
+KR107,Student 8,Computer Fundamentals,2026-11-21,P
+KR107,Student 8,Computer Fundamentals,2026-11-22,P
+KR107,Student 8,Computer Fundamentals,2026-11-23,P
+KR107,Student 8,Computer Fundamentals,2026-11-24,P
+KR108,Student 9,Computer Fundamentals,2026-11-15,P
+KR108,Student 9,Computer Fundamentals,2026-11-16,A
+KR108,Student 9,Computer Fundamentals,2026-11-17,P
+KR108,Student 9,Computer Fundamentals,2026-11-18,P
+KR108,Student 9,Computer Fundamentals,2026-11-19,P
+KR108,Student 9,Computer Fundamentals,2026-11-20,P
+KR108,Student 9,Computer Fundamentals,2026-11-21,A
+KR108,Student 9,Computer Fundamentals,2026-11-22,P
+KR108,Student 9,Computer Fundamentals,2026-11-23,P
+KR108,Student 9,Computer Fundamentals,2026-11-24,P
+KR109,Student 10,Computer Fundamentals,2026-11-15,P
+KR109,Student 10,Computer Fundamentals,2026-11-16,P
+KR109,Student 10,Computer Fundamentals,2026-11-17,P
+KR109,Student 10,Computer Fundamentals,2026-11-18,P
+KR109,Student 10,Computer Fundamentals,2026-11-19,P
+KR109,Student 10,Computer Fundamentals,2026-11-20,P
+KR109,Student 10,Computer Fundamentals,2026-11-21,P
+KR109,Student 10,Computer Fundamentals,2026-11-22,A
+KR109,Student 10,Computer Fundamentals,2026-11-23,P
+KR109,Student 10,Computer Fundamentals,2026-11-24,P
+KR110,Student 11,Computer Fundamentals,2026-11-15,P
+KR110,Student 11,Computer Fundamentals,2026-11-16,P
+KR110,Student 11,Computer Fundamentals,2026-11-17,P
+KR110,Student 11,Computer Fundamentals,2026-11-18,P
+KR110,Student 11,Computer Fundamentals,2026-11-19,P
+KR110,Student 11,Computer Fundamentals,2026-11-20,A
+KR110,Student 11,Computer Fundamentals,2026-11-21,P
+KR110,Student 11,Computer Fundamentals,2026-11-22,P
+KR110,Student 11,Computer Fundamentals,2026-11-23,P
+KR110,Student 11,Computer Fundamentals,2026-11-24,P
+KR111,Student 12,Computer Fundamentals,2026-11-15,P
+KR111,Student 12,Computer Fundamentals,2026-11-16,P
+KR111,Student 12,Computer Fundamentals,2026-11-17,P
+KR111,Student 12,Computer Fundamentals,2026-11-18,P
+KR111,Student 12,Computer Fundamentals,2026-11-19,P
+KR111,Student 12,Computer Fundamentals,2026-11-20,P
+KR111,Student 12,Computer Fundamentals,2026-11-21,A
+KR111,Student 12,Computer Fundamentals,2026-11-22,P
+KR111,Student 12,Computer Fundamentals,2026-11-23,A
+KR111,Student 12,Computer Fundamentals,2026-11-24,P
+KR112,Student 13,Computer Fundamentals,2026-11-15,P
+KR112,Student 13,Computer Fundamentals,2026-11-16,P
+KR112,Student 13,Computer Fundamentals,2026-11-17,P
+KR112,Student 13,Computer Fundamentals,2026-11-18,P
+KR112,Student 13,Computer Fundamentals,2026-11-19,P
+KR112,Student 13,Computer Fundamentals,2026-11-20,P
+KR112,Student 13,Computer Fundamentals,2026-11-21,P
+KR112,Student 13,Computer Fundamentals,2026-11-22,P
+KR112,Student 13,Computer Fundamentals,2026-11-23,A
+KR112,Student 13,Computer Fundamentals,2026-11-24,P
+KR113,Student 14,Computer Fundamentals,2026-11-15,P
+KR113,Student 14,Computer Fundamentals,2026-11-16,P
+KR113,Student 14,Computer Fundamentals,2026-11-17,P
+KR113,Student 14,Computer Fundamentals,2026-11-18,P
+KR113,Student 14,Computer Fundamentals,2026-11-19,P
+KR113,Student 14,Computer Fundamentals,2026-11-20,A
+KR113,Student 14,Computer Fundamentals,2026-11-21,P
+KR113,Student 14,Computer Fundamentals,2026-11-22,P
+KR113,Student 14,Computer Fundamentals,2026-11-23,P
+KR113,Student 14,Computer Fundamentals,2026-11-24,P
+KR114,Student 15,Computer Fundamentals,2026-11-15,P
+KR114,Student 15,Computer Fundamentals,2026-11-16,P
+KR114,Student 15,Computer Fundamentals,2026-11-17,P
+KR114,Student 15,Computer Fundamentals,2026-11-18,P
+KR114,Student 15,Computer Fundamentals,2026-11-19,P
+KR114,Student 15,Computer Fundamentals,2026-11-20,P
+KR114,Student 15,Computer Fundamentals,2026-11-21,P
+KR114,Student 15,Computer Fundamentals,2026-11-22,P
+KR114,Student 15,Computer Fundamentals,2026-11-23,P
+KR114,Student 15,Computer Fundamentals,2026-11-24,P
+KR115,Student 16,Computer Fundamentals,2026-11-15,P
+KR115,Student 16,Computer Fundamentals,2026-11-16,A
+KR115,Student 16,Computer Fundamentals,2026-11-17,P
+KR115,Student 16,Computer Fundamentals,2026-11-18,P
+KR115,Student 16,Computer Fundamentals,2026-11-19,P
+KR115,Student 16,Computer Fundamentals,2026-11-20,P
+KR115,Student 16,Computer Fundamentals,2026-11-21,P
+KR115,Student 16,Computer Fundamentals,2026-11-22,P
+KR115,Student 16,Computer Fundamentals,2026-11-23,A
+KR115,Student 16,Computer Fundamentals,2026-11-24,P
+KR116,Student 17,Computer Fundamentals,2026-11-15,P
+KR116,Student 17,Computer Fundamentals,2026-11-16,P
+KR116,Student 17,Computer Fundamentals,2026-11-17,A
+KR116,Student 17,Computer Fundamentals,2026-11-18,P
+KR116,Student 17,Computer Fundamentals,2026-11-19,P
+KR116,Student 17,Computer Fundamentals,2026-11-20,P
+KR116,Student 17,Computer Fundamentals,2026-11-21,P
+KR116,Student 17,Computer Fundamentals,2026-11-22,P
+KR116,Student 17,Computer Fundamentals,2026-11-23,P
+KR116,Student 17,Computer Fundamentals,2026-11-24,P
+KR117,Student 18,Computer Fundamentals,2026-11-15,A
+KR117,Student 18,Computer Fundamentals,2026-11-16,A
+KR117,Student 18,Computer Fundamentals,2026-11-17,P
+KR117,Student 18,Computer Fundamentals,2026-11-18,A
+KR117,Student 18,Computer Fundamentals,2026-11-19,A
+KR117,Student 18,Computer Fundamentals,2026-11-20,P
+KR117,Student 18,Computer Fundamentals,2026-11-21,P
+KR117,Student 18,Computer Fundamentals,2026-11-22,P
+KR117,Student 18,Computer Fundamentals,2026-11-23,P
+KR117,Student 18,Computer Fundamentals,2026-11-24,P
+KR118,Student 19,Computer Fundamentals,2026-11-15,P
+KR118,Student 19,Computer Fundamentals,2026-11-16,P
+KR118,Student 19,Computer Fundamentals,2026-11-17,P
+KR118,Student 19,Computer Fundamentals,2026-11-18,P
+KR118,Student 19,Computer Fundamentals,2026-11-19,P
+KR118,Student 19,Computer Fundamentals,2026-11-20,P
+KR118,Student 19,Computer Fundamentals,2026-11-21,A
+KR118,Student 19,Computer Fundamentals,2026-11-22,P
+KR118,Student 19,Computer Fundamentals,2026-11-23,A
+KR118,Student 19,Computer Fundamentals,2026-11-24,P
+KR119,Student 20,Computer Fundamentals,2026-11-15,P
+KR119,Student 20,Computer Fundamentals,2026-11-16,P
+KR119,Student 20,Computer Fundamentals,2026-11-17,A
+KR119,Student 20,Computer Fundamentals,2026-11-18,P
+KR119,Student 20,Computer Fundamentals,2026-11-19,A
+KR119,Student 20,Computer Fundamentals,2026-11-20,P
+KR119,Student 20,Computer Fundamentals,2026-11-21,P
+KR119,Student 20,Computer Fundamentals,2026-11-22,P
+KR119,Student 20,Computer Fundamentals,2026-11-23,A
+KR119,Student 20,Computer Fundamentals,2026-11-24,P
